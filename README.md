@@ -1,5 +1,17 @@
 # Hint2Gen
 
+<p align="center">
+  <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Tu_Hint2Gen_Bridging_Understanding_and_Generation_via_Code-structured_Hints_CVPR_2026_paper.pdf"><img src="https://img.shields.io/badge/Paper-CVPR_2026-1d4e89" alt="Paper"></a>
+  <a href="https://yuanpengtu.github.io/hint2gen/"><img src="https://img.shields.io/badge/Project_Page-blue" alt="Project Page"></a>
+  <img src="https://img.shields.io/badge/CVPR_2026-Poster-1d4e89" alt="CVPR 2026 Poster">
+</p>
+
+**Yuanpeng Tu, Yunpeng Chen, Xi Chen, Liang Li, Hengshuang Zhao**
+
+## Updates
+* [2026.2] 🔥 Hint2Gen is accepted by **CVPR 2026**. [Paper](https://openaccess.thecvf.com/content/CVPR2026/papers/Tu_Hint2Gen_Bridging_Understanding_and_Generation_via_Code-structured_Hints_CVPR_2026_paper.pdf) · [Poster page](https://cvpr.thecvf.com/virtual/2026/poster/39823) · [Project page](https://yuanpengtu.github.io/hint2gen/)
+
+
 Official repository for **Hint2Gen: Bridging Understanding and Generation via Code-structured Hints**.
 
 Hint2Gen studies a core failure mode of current unified image generation models: they often fail on **reasoning-intensive visual tasks** even when VLMs or LLMs can solve the same tasks symbolically.  
@@ -36,7 +48,8 @@ The seven reasoning dimensions include:
 
 ## Paper
 
-**Title**: Hint2Gen: Bridging Understanding and Generation via Code-structured Hints
+**Title**: Hint2Gen: Bridging Understanding and Generation via Code-structured Hints  
+**Venue**: CVPR 2026 (Poster) — [paper](https://openaccess.thecvf.com/content/CVPR2026/papers/Tu_Hint2Gen_Bridging_Understanding_and_Generation_via_Code-structured_Hints_CVPR_2026_paper.pdf)
 
 ## Released data
 
@@ -332,10 +345,10 @@ For each sample, the pipeline writes:
 If you use this project or the benchmark, please cite the paper:
 
 ```bibtex
-@article{tu2026hint2gen,
+@inproceedings{tu2026hint2gen,
   title={Hint2Gen: Bridging Understanding and Generation via Code-structured Hints},
   author={Tu, Yuanpeng and Chen, Yunpeng and Chen, Xi and Li, Liang and Zhao, Hengshuang},
-  journal={arXiv preprint arXiv},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
   year={2026}
 }
 ```
